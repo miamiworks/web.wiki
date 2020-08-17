@@ -1,5 +1,7 @@
 # Getting Started Contributing to MiamiTech.Works
-Welcome! First off, you're amazing just for being here - thank you for taking time to contribute to this project. Together, we'll do a lot of good (and have some fun along the way 😃)
+Welcome! First off, you're amazing just for being here - thank you for taking time to contribute to this project. 
+
+Together, we'll do a lot of good and, hopefully have some fun along the way 😃
 
 ## Resources
 Our GitHub organization is broken into three teams and repositories.
