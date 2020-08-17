@@ -1,8 +1,17 @@
 # 🎯 Current Focus
-## Jobs Page
+
+## ⚡️ Current Release
+### Jobs Experience and Home Page Improvements (v1.5)
+**Target Release Date:** TBD
+
+**Overview:** 
+_Jobs Page MVP_
 A dedicated page to help users discover and search for curated jobs from companies hiring in the Miami market. 
 
 From within this page, users should not only be able to search and filter through job listings, but also be presented with relevant content, coaching, and/or courses that may be of value based on their actions. 
+
+_Home Page Improvements_
+
 
 # 📑 Next Up
 ## Courses Page
@@ -16,12 +25,8 @@ A dedicated page mapping out a curriculum to help those who need a combination o
 ## About Page
 A dedicated page to acknowledge the contributions of partners in the continued development of this project. 
 
-## ⚡️ Current Release
-### Jobs Experience and Home Page Improvements (v1.5)
-Target Release Date: TBD
-
-## 📌 Previous Releases
-### MVP Release (v1.0)
+# 📌 Previous Releases
+## MVP Release (v1.0)
 **Launched:** August 13th, 2020
 
 **Contributors:** Bernardo Lopez, Alejandro Sanchez, Cari Perez, Newton Porter, Jonathan Ferragut, Fidel Rosell, Jay Ciesluk, Mike Berrio, Crystal Rodrigue, Diana Montano
