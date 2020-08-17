@@ -1,7 +1,7 @@
 # 🎯 Current Focus
 
 ## ⚡️ Current Release
-### Jobs Experience and Home Page Improvements (v1.5)
+### [Jobs MVP, Analytics, & Home Page Improvements (v1.5)](https://github.com/miamiworks/web/milestone/1)
 **Target Release Date:** TBD
 
 _Jobs Page MVP_
