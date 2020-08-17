@@ -7,8 +7,8 @@ Together, we'll do a lot of good and, hopefully have some fun along the way 😃
 Our GitHub organization is broken into three teams and repositories.
 ### Teams
 1. Design - 
-2. Frontend - 
-3. Backend - 
+2. Frontend - [ReadMe](https://github.com/miamiworks/web) 
+3. Backend - [ReadMe](https://github.com/miamiworks/web) 
 
 ### Repositories
 1. Web - 
