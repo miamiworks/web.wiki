@@ -1,16 +1,18 @@
 # 🎯 Current Focus
 
-## ⚡️ Current Release
-### [Jobs MVP, Analytics, & Home Page Improvements (v1.5)](https://github.com/miamiworks/web/milestone/1)
+## ⚡️ Current Release: [Jobs MVP, Analytics, & Home Page Improvements (v1.5)](https://github.com/miamiworks/web/milestone/1)
 **Target Release Date:** TBD
 
-_Jobs Page MVP_
+_(1) Jobs Page MVP_
 
 A dedicated page to help users discover and search for curated jobs from companies hiring in the Miami market. 
 
 From within this page, users should not only be able to search and filter through job listings, but also be presented with relevant content, coaching, and/or courses that may be of value based on their actions. 
 
-_Home Page Improvements_
+_(2) Analytics & SEO_
+
+
+_(3) Home Page Improvements_
 
 
 # 📑 Next Up
