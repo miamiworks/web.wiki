@@ -1,7 +1,7 @@
 # 🎯 Current Focus
 
 ## ⚡️ Current Release: [Jobs MVP, Analytics, & Home Page Improvements (v1.5)](https://github.com/miamiworks/web/milestone/1)
-**Target Release Date:** TBD
+**Target Release Date:** September 2nd, 2020
 
 _(1) Jobs Page MVP_
 
