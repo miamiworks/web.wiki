@@ -20,6 +20,8 @@ If you need access to a particular access or aren't on the team you need to be p
 ### Communications
 Other than issue-specific dialogue (which takes place on GitHub for both engineering and design), our primary communications/collaboration channel is the MiamiTech.Works Slack Organization. 
 
+## Project Roadmap
+
 ## Development Stages & Automation
 1. **Backlog** - newly added issues automatically flow into here.
 2. **To Do** - re-opened issues or pull requests that were previously open automatically flow into here.
