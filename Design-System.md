@@ -1,7 +1,7 @@
 
 ## Colors
-Light Blue 4044AA
-Blue 282A62
+Light Blue `#4044AA`
+Blue `282A62`
 Dark Blue #171838
 White #FFFFFF
 Light Grey #F8FAFA
