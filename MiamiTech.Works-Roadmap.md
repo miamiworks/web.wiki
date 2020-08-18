@@ -2,6 +2,7 @@
 
 ## ⚡️ Current Release: [Jobs MVP, Analytics, & Home Page Improvements (v1.5)](https://github.com/miamiworks/web/milestone/1)
 **Target Release Date:** September 2nd, 2020
+**Target Deliverable Timelines** [See Miro](https://miro.com/app/board/o9J_ku0rPvE=/)
 
 _(1) Jobs Page MVP_
 
