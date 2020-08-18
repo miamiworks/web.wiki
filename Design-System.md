@@ -1,6 +1,6 @@
 
 ## Colors
-🔗  [Figma](https://www.figma.com/file/6SMBgAOsrFc0Vf4oUnDsSe/MiamiTech.Works?node-id=81%3A41)
+[Figma File](https://www.figma.com/file/6SMBgAOsrFc0Vf4oUnDsSe/MiamiTech.Works?node-id=81%3A41)
 
 **Light Blue** `#4044AA`
 
